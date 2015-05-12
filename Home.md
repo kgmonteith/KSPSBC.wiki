@@ -6,4 +6,4 @@
 * **Joystick input warning lights.** The Steel Battalion control is finnicky, and the aiming level doesn't return to neutral. Are you only trimming yaw, or are you accidentally pitching forward too? Convenient warning lights will tell you when the sticks and pedals leave the deadzone!
 * **Automatic deadzone detection.** The controller software reads your KSP settings and figures out your personal deadzone settings. No manual configuration needed!
 * **Swap yaw & roll inputs with the flip of a switch.** Yaw with rockets! Roll with airplanes!
-* **Random flashing lights.** For total immersion! (Yes, it's easy to turn these off!)
+* **Random flashing lights.** For total immersion! (Yes, it's easy to turn these off.)
