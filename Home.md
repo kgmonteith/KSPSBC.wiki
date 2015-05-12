@@ -1,3 +1,5 @@
+# Introduction
+
 # Features
 
 * **Different button layouts for flying, EVAs, and ship construction.** Completely replaces the keyboard! Use the gear shift lever to manually change between modes. Or shift into high gear to enable...
@@ -8,3 +10,10 @@
 * **Swap yaw & roll inputs with the flip of a switch.** Yaw with rockets! Roll with airplanes!
 * **Alternate function keys.** The "Comms" buttons trigger action groups 1-5. Hold down the "function shift" button, and they switch to action groups 6-10!
 * **Random flashing lights.** For total immersion! (Yes, it's easy to turn these off.)
+
+# Installation
+
+# Configuration
+
+# Key bindings
+
