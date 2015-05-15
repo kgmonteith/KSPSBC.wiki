@@ -1,6 +1,6 @@
 These are the supported options you can change in the KSPSBC.cs. Any other changes are at your own risk.
 
-* `kspPath`&mdash;Path to your KSP installation directory
+* `kspPath` -- Path to your KSP installation directory
 
         `const bool enableStageLockWarning = true;
         const bool useExtendedFunctionKeys = false; // Not implemented properly this release, wait for it
