@@ -28,7 +28,7 @@ Note that the center and right footpedals work together to act as a single axis.
 
 ### Vessel tab
 
-* **Add Backslash as a secondary Emergency abort key**. (Backspace isn't currently working in steel-batallion-64.)
+* **Add Backslash as a secondary "Emergency abort" key**. (Backspace isn't currently working in steel-batallion-64.)
 * Wheels
     * Steering Axis: Aiming lever left+right (vJoy axis 0)
     * Throttle Axis: Rotation lever (vJoy axis 5)
@@ -42,6 +42,7 @@ Note that the center and right footpedals work together to act as a single axis.
     * Translate Up/Down: Aiming lever forward+back (vJoy axis 1)
 
 ### Game tab
+* **Add Backslash as a secondary "Camera reset" key**
 * Camera
     * Camera Horizontal: Sight Change left+right (vJoy axis 6)
     * Camera Vertical: Sight Change up+down (vJoy axis 3)
