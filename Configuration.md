@@ -4,6 +4,8 @@ For most axes, I recommend setting a 10-20% deadzone. The Steel Battalion contro
 
 Note that the center and right footpedals work together to act as a single axis.
 
+**_Make sure the Fuel Flow Rate (steering lock) and Buffer Material (throttle lock) toggle switches are enabled (set to the LEFT) when configuring your joystick settings in KSP._** Otherwise, KSP won't receive input from the joystick, and it won't detect the axis.
+
 ### Flight tab
 * Rotation
     * Pitch Axis: Aiming lever forward+back (vJoy axis 1)
