@@ -13,7 +13,12 @@
 
 # Installation
 
+See the [[Installation]] page.
+
 # Configuration
+
+See the [[Configuration]] page.
 
 # Key bindings
 
+See the [[ButtonLayout]] page.
