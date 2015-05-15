@@ -7,7 +7,7 @@ KSPSBC allows you to play Kerbal Space Program with a Steel Battalion controller
 * **Different button layouts for flying, EVAs, and ship construction.** Completely replaces the keyboard! Use the gear shift lever to manually change between modes. Or shift into high gear to enable...
 * **Automatic state change detection.** Install the provided KSP mod, shift into 5th gear, and the controller will dynamically configure itself. Automatically change between flight/EVA/ship editor modes! Buttons light up to match the state of the active ship!
 * **Toggles to enable & disable steering and thrust.** Are you worried about accidentally nudging the thrust lever, sending your Kerbals plummeting back into atmo? Use toggle switches to turn off the sticks and pedals!
-* **Joystick input warning lights.** The Steel Battalion control is finnicky, and the aiming level doesn't return to neutral. Are you only trimming yaw, or are you accidentally pitching forward too? Convenient warning lights will tell you when the sticks and pedals leave the deadzone!
+* **Joystick input warning lights.** The Steel Battalion control is finnicky, and the aiming level doesn't return to neutral. Are you just trimming yaw, or are you pitching forward too? Convenient warning lights will tell you when the sticks and pedals leave the deadzone!
 * **Automatic deadzone detection.** The controller software reads your KSP settings and figures out your personal deadzone settings. No manual configuration needed!
 * **Swap yaw & roll inputs with the flip of a switch.** Yaw with rockets! Roll with airplanes!
 * **Alternate function keys.** Hold down the function shift key to access alternate key bindings!
