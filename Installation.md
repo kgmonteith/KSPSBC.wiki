@@ -1,7 +1,7 @@
 These instructions assume KSP is already installed. Make sure you've fired it up at least once before proceeding.
 
 1. Plug in your Steel Battalion controller
-1. Download and install the steel-batallion-64 version 3.0 release. [Here's a direct download link.](https://sourceforge.net/projects/steel-batallion-64/files/SBC%203.0/SBC_v3.0.zip/download)
+1. Download and install the [steel-batallion-64](https://sourceforge.net/projects/steel-batallion-64/) version 3.0 release. [Here's a direct download link.](https://sourceforge.net/projects/steel-batallion-64/files/SBC%203.0/SBC_v3.0.zip/download)
     * Windows may complain that the file or driver isn't common. Click accept.
     * SBC 3.0 will install vJoy and the USB controller driver, as well as some required .NET packages.
 1. Run the (newly-installed) "Configure vJoy" application
