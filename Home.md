@@ -1,5 +1,7 @@
 # Introduction
 
+KSPSBC allows you to play Kerbal Space Program with a Steel Battalion controller. It uses the [steel-batallion-64](https://sourceforge.net/projects/steel-batallion-64/) driver wrapper by hacknfly. A small KSP mod is provided to generate streaming state information.
+
 # Features
 
 * **Different button layouts for flying, EVAs, and ship construction.** Completely replaces the keyboard! Use the gear shift lever to manually change between modes. Or shift into high gear to enable...
