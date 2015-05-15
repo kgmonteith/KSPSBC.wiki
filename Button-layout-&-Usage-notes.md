@@ -18,6 +18,16 @@
 
 ### Flight mode
 
+![](http://i.imgur.com/o1WOk9P.png)
+
 ### EVA mode
 
+![](http://i.imgur.com/n2Ehnou.png)
+
+### Flight/EVA function shifted keys
+
+![](http://i.imgur.com/RKyGaPP.png)
+
 ### Ship editor mode
+
+![](http://i.imgur.com/EQgDLfI.png)
