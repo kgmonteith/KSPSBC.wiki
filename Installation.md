@@ -7,7 +7,7 @@ These instructions assume KSP is already installed. Make sure you've fired it up
 1. Run the (newly-installed) "Configure vJoy" application
     * Change the "Number of Buttons" for vJoy Device #1 from 8 to 39 and click apply.
     * You should now have only one implemented vJoy device. If you have more than one, the joystick inputs may not register in KSP.
-1. Download and unzip the latest KSPSBC release
+1. Download and unzip the [latest KSPSBC release](https://github.com/kgmonteith/KSPSBC/releases/latest)
 1. Put the KSPSBC.dll file in the "Plugins" folder of your KSP installation
 1. Open the KSPSBC.cs script in a text editor
     * Change the `kspPath` variable to point to the root of your KSP installation
