@@ -15,5 +15,5 @@ These instructions assume KSP is already installed. Make sure you've fired it up
     * Select File > Open, choose the KSPSBC.cs script, and click "Start"
     * The controller buttons will flash five times if the driver launched successfully.
 1. Launch KSP
-1. [Configuration](Configure your joystick inputs)
+1. [Configure your joystick inputs](Configuration)
 1. Play the game :D
