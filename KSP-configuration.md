@@ -1,4 +1,4 @@
-These are the recommended joystick mapping settings for use with KSPSBC. You can customize these controls as much as you want, but the controller may not work as intended. (Mostly, the steering & throttle lock toggle switches might not work properly.) Controller buttons are mapped to the default KSP key bindings; if you have changed your key bindings, the controller buttons won't work.
+These are the recommended joystick mapping settings for use with KSPSBC. You can customize these controls as much as you want, but the controller may not work as intended. (For example, the steering & throttle locks might turn off the wrong axes.) Controller buttons are mapped to the default KSP key bindings; if you have changed your key bindings, the controller buttons won't work.
 
 For most axes, I recommend setting a 10-20% deadzone. The Steel Battalion controller is touchy, and it's easy accidentally send joystick input without a healthy deadzone.
 
