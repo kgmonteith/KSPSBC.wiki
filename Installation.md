@@ -11,8 +11,7 @@ These instructions assume KSP is already installed. Make sure you've fired it up
 1. Put the KSPSBC.dll file in the "Plugins" folder of your KSP installation
 1. Open the KSPSBC.cs script in a text editor
     * Change the kspPath variable to point to the root of your KSP installation
-1. Run the SBC driver wrapper
-    * Release\Steel_Batallion_64_v2.exe in the SBC_v3.0 folder
+1. Run the SBC driver wrapper (Release\Steel_Batallion_64_v2.exe in the SBC_v3.0 folder)
     * Select File > Open, choose the KSPSBC.cs script, and click "Start"
     * The controller buttons will flash five times if the driver launched successfully.
 1. Launch KSP
