@@ -24,8 +24,8 @@ See the [[Installation]] page.
 
 # Configuration
 
-See the [[Configuration]] page.
+See the [[KSP configuration]] and [[Script configuration]] pages.
 
 # Button layout
 
-See the [[ButtonLayout]] page.
+See the [[Button layous & usage notes]] page.
