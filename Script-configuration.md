@@ -2,7 +2,7 @@ These are the supported options you can change in the KSPSBC.cs. Any other chang
 
 * `kspPath` -- Path to your KSP installation directory
 * `warnOnMissingStateFile` -- Assert to flash the "Magazine Change" button if the state information created by the KSPSBC.dll plugin can't be found
-* `getDeadzonesFromSettingsFile` -- Assert to acquire joystick deadzones from the KSP settings.cfg file on script startup
+* `getDeadzonesFromSettingsFile` -- Assert to acquire joystick deadzone values from the KSP settings.cfg file on script startup
 * `enableStageLockWarning` -- Assert to light the "Chaff" button and flash the "Start" button when the stage lock is enabled in flight mode
 * `displayDeadzoneAlerts` -- Turn on warning lights when the joysticks leave the deadzone. Modes:
     * `none` -- Turn off alerts
