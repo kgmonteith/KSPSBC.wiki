@@ -25,3 +25,24 @@ Note that the center and right footpedals work together to act as a single axis.
     * Throttle (Incremental): Rotation lever (vJoy axis 5)
         * Deselect "Docking (Translation)"
         * Select Invert
+
+### Vessel tab
+
+* **Add Backslash as a secondary Emergency abort key**. (Backspace isn't currently working in steel-batallion-64.)
+* Wheels
+    * Steering Axis: Aiming lever left+right (vJoy axis 0)
+    * Throttle Axis: Rotation lever (vJoy axis 5)
+        * Select Invert
+
+### Kerbals
+
+* These don't matter much, use whatever works for you. I use these:
+    * Translate Forward/Back: Rotation lever (vJoy axis 5)
+    * Translate Left/Right: Aiming lever left+right (vJoy axis 0)
+    * Translate Up/Down: Aiming lever forward+back (vJoy axis 1)
+
+### Game
+* Camera
+    * Camera Horizontal: Sight Change left+right (vJoy axis 6)
+    * Camera Vertical: Sight Change up+down (vJoy axis 3)
+       * Invert, or not. I prefer inverted.
