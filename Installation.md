@@ -10,7 +10,7 @@ These instructions assume KSP is already installed. Make sure you've fired it up
 1. Download and unzip the latest KSPSBC release
 1. Put the KSPSBC.dll file in the "Plugins" folder of your KSP installation
 1. Open the KSPSBC.cs script in a text editor
-    * Change the kspPath variable to point to the root of your KSP installation
+    * Change the `kspPath` variable to point to the root of your KSP installation
     * Change any [script configuration options](Script configuration) you want
 1. Run the SBC driver wrapper (Release\Steel_Batallion_64_v2.exe in the SBC_v3.0 folder)
     * Select File > Open, choose the KSPSBC.cs script, and click "Start"
