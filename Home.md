@@ -11,6 +11,11 @@
 * **Alternate function keys.** The "Comms" buttons trigger action groups 1-5. Hold down the "function shift" button, and they switch to action groups 6-10!
 * **Random flashing lights.** For total immersion! (Yes, it's easy to turn these off.)
 
+# Compatibility
+* Requires a Steel Battalion controller (derp) and a 3-foot or shorter female Xbox to male USB cable.
+* Requires Windows 7 64-bit or Windows 8.1 64-bit for the driver wrapper.
+* Mod compatibility? No earthly idea. Runs well in stock KSP.
+
 # Installation
 
 See the [[Installation]] page.
@@ -19,6 +24,6 @@ See the [[Installation]] page.
 
 See the [[Configuration]] page.
 
-# Key bindings
+# Button layout
 
 See the [[ButtonLayout]] page.
