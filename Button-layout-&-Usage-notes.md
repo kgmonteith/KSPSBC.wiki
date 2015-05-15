@@ -12,7 +12,8 @@
 
 * In flight and EVA modes, enabling the VT-Location Measurement toggle switch swaps the Aiming Lever left/right axis with the Center/Right foot pedal axis. This swaps yaw/rudder with roll. (Typically, rolling with the aiming lever feels more natural when flying aircraft, and yawing feels more natural when flying rockets.)
 
-* The joystick and pedal mappings below assume you're using the (recommended settings)[KSP configuration].
+* The joystick and pedal mappings below assume you're using the [recommended settings](KSP configuration).
+
 # Button layout
 
 ### Flight mode
