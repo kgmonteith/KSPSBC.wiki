@@ -10,6 +10,8 @@
 
 * In flight and EVA modes, the Extinguisher button acts a "function shift" key. Holding this button changes the key bindings on for the buttons on the top row the center blocks. (The affected keys will light up.)
 
+* In flight and EVA modes, enabling the VT-Location Measurement toggle switch swaps the Aiming Lever left/right axis with the Center/Right foot pedal axis. This swaps yaw/rudder with roll. (Typically, rolling with the aiming lever feels more natural when flying aircraft, and yawing feels more natural when flying rockets.)
+
 # Button layout
 
 ### Flight mode
