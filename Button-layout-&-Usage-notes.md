@@ -16,6 +16,8 @@
 
 # Button layout
 
+Full-size images [available on Imgur](http://imgur.com/a/JiZvZ)
+
 ### Flight mode
 
 ![](http://i.imgur.com/o1WOk9P.png)
