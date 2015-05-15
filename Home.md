@@ -10,8 +10,8 @@ KSPSBC allows you to play Kerbal Space Program with a Steel Battalion controller
 * **Joystick input warning lights.** The Steel Battalion control is finnicky, and the aiming level doesn't return to neutral. Are you only trimming yaw, or are you accidentally pitching forward too? Convenient warning lights will tell you when the sticks and pedals leave the deadzone!
 * **Automatic deadzone detection.** The controller software reads your KSP settings and figures out your personal deadzone settings. No manual configuration needed!
 * **Swap yaw & roll inputs with the flip of a switch.** Yaw with rockets! Roll with airplanes!
-* **Alternate function keys.** The "Comms" buttons trigger action groups 1-5. Hold down the "function shift" button, and they switch to action groups 6-10!
-* **Random flashing lights.** For total immersion! (Yes, it's easy to turn these off.)
+* **Alternate function keys.** Hold down the function shift key to access alternate key bindings!
+* **Random flashing lights.** For total immersion!
 
 # Compatibility
 * Requires a Steel Battalion controller (derp) and a 3-foot or shorter female Xbox to male USB cable.
