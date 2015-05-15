@@ -5,7 +5,7 @@ These instructions assume KSP is already installed. Make sure you've fired it up
     * Windows may complain that the file or driver isn't common. Click accept.
     * SBC 3.0 will install vJoy and the USB controller driver, as well as some required .NET packages.
 1. Run the (newly-installed) "Configure vJoy" application
-    * Change the "Number of Buttons" for vJoy Device 1 to 39 and click apply.
+    * Change the "Number of Buttons" for vJoy Device #1 to 39 and click apply.
     * You should now have only one implemented vJoy device. If you have more than one, the joystick inputs may not register in KSP.
 1. Download and unzip the latest KSPSBC package
 1. Put the KSPSBC.dll file in the "Plugins" folder of your KSP installation
