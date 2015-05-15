@@ -1,4 +1,4 @@
-# Usage
+# Usage notes
 
 * Use the gear shift lever to change between controller modes
     * Gear 5: Automatic mode. If the KSPSBC.dll plugin is installed, the controller will reconfigure itself and change modes automatically.
