@@ -28,4 +28,4 @@ See the [[KSP configuration]] and [[Script configuration]] pages.
 
 # Button layout
 
-See the [[Button layous & usage notes]] page.
+See the [[Button layouts & usage notes]] page.
