@@ -18,4 +18,4 @@ These instructions assume KSP is already installed. Make sure you've fired it up
 1. Launch KSP
 1. [Configure your joystick settings in KSP](KSP configuration)
 1. [Consult the button-to-key bindings](Button layout)
-1. Enjoy your amazing controller :D
+1. Enjoy the game with your fancy controller :D
