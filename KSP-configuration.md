@@ -23,7 +23,6 @@ Note that the center and right footpedals work together to act as a single axis.
         * Deselect "Staging" and "Docking (Rotation)"
 * Throttle
     * Throttle Axis: Left pedal (vJoy axis 4)
-        * Set Dead Zone to 0; KSP is bugged for continuous throttles
     * Throttle (Incremental): Rotation lever (vJoy axis 5)
         * Deselect "Docking (Translation)"
         * Select Invert
